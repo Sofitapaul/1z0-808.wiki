@@ -18,7 +18,7 @@ Number of Questions: 70
 * Enlarge your salary, job opportunities, and credibility by adding new credentials in your resume
 * Get officially accredited as a Java Professional
 
-# OCAJP 8 Certification Exam Curriculum
+# OCAJP 8 Certification Exam Syllabus
 * Java Basics
 * Working With Java Data Types
 * Using Operators and Decision Constructs
@@ -28,6 +28,8 @@ Number of Questions: 70
 * Working with Inheritance
 * Handling Exceptions
 * Working with Selected classes from the Java API
+
+### [Detailed OCAJP 1Z0-808 Exam Syllabus](http://www.oraclestudy.com/oracle-1z0-808-certification-exam-syllabus)
 
 ## Top reasons to register for OCAJP 8 Certification?
 * Oracle Certified Java Associate certification is significant, and it enhances your potential to jump ahead in Java.
