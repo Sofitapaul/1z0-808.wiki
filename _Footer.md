@@ -1,0 +1,1 @@
+# Start your preparation today by checking your current level of understanding, appear in [free OCAJP 8 practice questions](http://www.oraclestudy.com/files/oraclestudy/download/1Z0-808-Java-SE-8-Programmer-I.pdf).
