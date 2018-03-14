@@ -1,0 +1,1 @@
+![1Z0-808, OCAJP Questions](http://www.oraclestudy.com/files/oraclestudy/download/Oracle-1Z0-808-Certification-Practice-Exam.png)
