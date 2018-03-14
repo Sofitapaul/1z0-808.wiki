@@ -10,7 +10,7 @@ Number of Questions: 70
 * Recommended [OCAJP 1Z0-808 Online Practice Exams](http://www.oraclestudy.com/1z0-808-java-se-8-programmer-i)
 * Validated Against: This exam has been written for the Java SE 8 release.
 * Format:	Multiple Choice
-* Exam Price: USD 50
+* Exam Price: USD 150
 
 ## Benefits of OCAJP 8 Certification
 * Cover all fundamental aspects of Java programming (focus on breadth of knowledge) from Oracle’s perspective
